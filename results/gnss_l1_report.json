@@ -1,0 +1,48 @@
+{
+  "system": "GPS L1 C/A (1575.42 MHz) Baseband Receiver Engine",
+  "sample_rate_hz": 4092000.0,
+  "prns_scanned": 32,
+  "satellites_acquired": 4,
+  "acquired_channels": [
+    {
+      "prn": 3,
+      "acq_metric_ratio": 196.01,
+      "detected_doppler_hz": -3250.0,
+      "detected_code_chip": 142.0,
+      "estimated_cn0_dbhz": 46.88,
+      "doppler_error_hz": 0.0,
+      "code_error_chips": 0.0
+    },
+    {
+      "prn": 14,
+      "acq_metric_ratio": 143.23,
+      "detected_doppler_hz": 1150.0,
+      "detected_code_chip": 418.0,
+      "estimated_cn0_dbhz": 45.51,
+      "doppler_error_hz": 0.0,
+      "code_error_chips": 0.0
+    },
+    {
+      "prn": 22,
+      "acq_metric_ratio": 190.27,
+      "detected_doppler_hz": 4750.0,
+      "detected_code_chip": 689.0,
+      "estimated_cn0_dbhz": 46.75,
+      "doppler_error_hz": 0.0,
+      "code_error_chips": 0.0
+    },
+    {
+      "prn": 29,
+      "acq_metric_ratio": 116.21,
+      "detected_doppler_hz": -1450.0,
+      "detected_code_chip": 884.0,
+      "estimated_cn0_dbhz": 44.59,
+      "doppler_error_hz": 0.0,
+      "code_error_chips": 0.0
+    }
+  ],
+  "prn03_nav_bits_decoded": [
+    1,
+    -1
+  ]
+}
