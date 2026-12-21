@@ -19,4 +19,4 @@ An industrial-grade **GNSS Baseband DSP Receiver Engine** in **Python & NumPy** 
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/gnss-gps-l1-ca-acquisition-tracking-engine/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
